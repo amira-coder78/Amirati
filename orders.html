@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AMIRATI - My orders</title>
+<link rel="stylesheet" href="orders.css" />
+</head>
+<body>
+<div class="top-notice">COMPLIMENTARY SHIPPING ON ORDERS OVER $250</div>
+<header class="navbar">
+<a href="home.html" class="brand">
+<img src="Home images/tag.svg" alt="Amirati" class="icon-img" />
+<span>AMIRATI</span></a>
+<nav class="nav-menu">
+<a href="home.html">Home</a>
+<a href="home.html#categories">Collections</a>
+<a href="home.html#selected-pieces">New arrivals</a>
+<a href="orders.html" class="active">My orders</a></nav>
+<div class="nav-right">
+<button type="button" class="theme-btn" id="themeToggle" title="Switch theme">
+<img src="Home images/sun.svg" alt="sun" class="icon-img icon-sun" />
+<img src="Home images/moon.svg" alt="moon" class="icon-img icon-moon" /></button>
+<a href="home.html#selected-pieces" class="nav-icon" title="Search">
+<img src="Home images/search.svg" alt="Search" class="icon-img" /></a>
+<a href="login.html" class="nav-icon" title="Account">
+<img src="Home images/person.svg" alt="Account" class="icon-img" /></a>
+<a href="home.html#shopping-bag" class="nav-icon bag-link" title="Shopping bag">
+<img src="Home images/bag.svg" alt="Bag" class="icon-img" />
+<span id="bagCount"></span></a></div>
+</header>
+<main class="page-wrap">
+<div class="breadcrumb">
+<a href="home.html">Home</a>
+<span>&rsaquo;</span>
+<span class="current">My orders</span>
+</div>
+<div class="page-head">
+<div>
+<p class="eyebrow">YOUR AMIRATI ACCOUNT</p>
+<h1>My orders</h1>
+<p class="sub-text">Track current deliveries and find details from past purchases.</p>
+</div>
+<a href="home.html#selected-pieces" class="continue-btn">Continue shopping &rarr;</a>
+</div>
+<section class="stats-grid">
+<div class="stat-card">
+<div class="stat-top">
+<span>Total orders</span>
+<span class="stat-box">
+<img src="Home images/bag.svg" alt="Total orders" class="icon-img" />
+</span>
+</div>
+<div class="stat-num" id="totalOrdersNum">6</div>
+<p class="stat-note">Since October 2026</p>
+</div><div class="stat-card">
+<div class="stat-top">
+<span>On the way</span>
+<span class="stat-box">
+<img src="Login images/truck.svg" alt="On the way" class="icon-img" />
+</span>
+</div>
+<div class="stat-num" id="onWayNum">2</div>
+<p class="stat-note">1 in transit &middot; 1 processing</p>
+</div>
+<div class="stat-card">
+<div class="stat-top">
+<span>Delivered</span>
+<span class="stat-box">
+<img src="Login images/check.svg" alt="Delivered" class="icon-img" />
+</span>
+</div>
+<div class="stat-num" id="deliveredNum">4</div>
+<p class="stat-note">Delivered to your address</p>
+</div>
+</section>
+<section class="history-card">
+<div class="history-top">
+<h2>Order history</h2>
+<div class="filters">
+<div class="search-box">
+<img src="Home images/search.svg" alt="Search" class="icon-img" />
+<input type="text" id="orderSearch" placeholder="Search order number" /></div>
+<select id="statusFilter">
+<option value="all">All statuses</option>
+<option value="In transit">In transit</option>
+<option value="Processing">Processing</option>
+<option value="Delivered">Delivered</option>
+</select>
+<select id="periodFilter">
+<option value="90">Last 90 days</option>
+<option value="30">Last 30 days</option>
+<option value="all">All time</option>
+</select>
+</div>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Date</th>
+<th>Items</th>
+<th>Total</th>
+<th>Status</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody id="ordersBody">
+<tr>
+<td class="order-id">#AM-1068</td>
+<td>Dec 10, 2026</td>
+<td>Dune Top Handle</td>
+<td>$480.00</td>
+<td><span class="status transit">&bull; In transit</span></td>
+<td><a href="#" class="view-link">View order &rsaquo;</a></td>
+</tr>
+<tr>
+<td class="order-id">#AM-1062</td>
+<td>Dec 09, 2026</td>
+<td>No. 07 Ambre</td>
+<td>$145.00</td>
+<td><span class="status processing">&bull; Processing</span></td>
+<td><a href="#" class="view-link">View order &rsaquo;</a></td>
+</tr>
+<tr>
+<td class="order-id">#AM-1049</td>
+<td>Dec 01, 2026</td>
+<td>Lune Signet Ring</td>
+<td>$185.00</td>
+<td><span class="status delivered">&bull; Delivered</span></td>
+<td><a href="#" class="view-link">View order &rsaquo;</a></td>
+</tr>
+<tr>
+<td class="order-id">#AM-1032</td>
+<td>Nov 21, 2026</td>
+<td>No. 07 Ambre &middot; 2 units</td>
+<td>$290.00</td>
+<td><span class="status delivered">&bull; Delivered</span></td>
+<td><a href="#" class="view-link">View order &rsaquo;</a></td>
+</tr><tr>
+<td class="order-id">#AM-1014</td>
+<td>Nov 05, 2026</td>
+<td>Lune Signet Ring</td>
+<td>$185.00</td>
+<td><span class="status delivered">&bull; Delivered</span></td>
+<td><a href="#" class="view-link">View order &rsaquo;</a></td>
+</tr><tr>
+<td class="order-id">#AM-1008</td>
+<td>Oct 23, 2026</td>
+<td>Dune Top Handle</td>
+<td>$480.00</td>
+<td><span class="status delivered">&bull; Delivered</span></td>
+<td><a href="#" class="view-link">View order &rsaquo;</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-bottom">
+<span id="showingText">Showing 1-6 of 6 orders</span>
+<span class="page-pill">Page 1</span>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-top">
+<div class="footer-brand">
+<div class="brand">
+<img src="Home images/tag.svg" alt="Amirati" class="icon-img" />
+<span>AMIRATI</span>
+</div>
+<p>Jewelry, leather and fragrance.</p></div>
+<div>
+<h4>EXPLORE</h4>
+<ul>
+<li><a href="home.html#categories">Collections</a></li>
+<li><a href="home.html#selected-pieces">New arrivals</a></li>
+<li><a href="orders.html">My orders</a></li>
+</ul></div>
+<div><h4>CLIENT CARE</h4>
+<ul><li><a href="#">Contact us</a></li>
+<li><a href="#">Delivery &amp; returns</a></li>
+<li><a href="#">Care guide</a></li>
+</ul>
+</div>
+<div>
+<h4>FOLLOW AMIRATI</h4>
+<ul>
+<li><a href="#">Instagram</a></li>
+<li><a href="#">Pinterest</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-end">
+<span>&copy; 2026 Amirati &middot; All rights reserved</span>
+<div class="footer-links">
+<a href="#">Privacy</a>
+<a href="#">Terms</a>
+<span>USD $</span>
+</div>
+</div>
+</div>
+</footer>
+<script src="api.js"></script>
+<script src="orders.js"></script>
+</body>
+</html>

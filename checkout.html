@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AMIRATI - Checkout</title>
+<link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+<div class="top-notice">COMPLIMENTARY SHIPPING ON ORDERS OVER $250</div>
+<header class="navbar">
+<a href="home.html" class="back-link">&larr; Back to boutique</a>
+<a href="home.html" class="brand">
+<img src="Home images/tag.svg" alt="Amirati" class="icon-img" />
+<span>AMIRATI</span>
+</a>
+<button type="button" class="theme-btn" id="themeToggle" title="Switch theme">
+<img src="Home images/sun.svg" alt="sun" class="icon-img icon-sun" />
+<img src="Home images/moon.svg" alt="moon" class="icon-img icon-moon" />
+</button>
+</header>
+<main class="checkout-wrap">
+<div class="breadcrumb">
+<a href="home.html">Home</a>
+<span>&rsaquo;</span>
+<span class="current">Checkout</span>
+</div>
+<div class="page-head">
+<p class="eyebrow">PRIVATE CHECKOUT</p>
+<h1>Complete your order</h1>
+<p class="sub-text">Enter your delivery details and choose how you prefer to pay.</p>
+</div>
+<div class="checkout-grid">
+<form class="checkout-form" id="checkoutForm">
+<section class="form-card">
+<h2>Delivery details</h2>
+<div class="field-row">
+<div class="input-group">
+<label for="customerName">Full name</label>
+<input type="text" id="customerName" placeholder="e.g.Mona Ashraf" required />
+</div>
+<div class="input-group">
+<label for="customerEmail">Email address</label>
+<input type="email" id="customerEmail" placeholder="you@example.com" required />
+</div>
+</div>
+<div class="field-row">
+<div class="input-group">
+<label for="customerPhone">Phone number</label>
+<input type="tel" id="customerPhone" placeholder="+20 100 000 0000" required />
+</div>
+<div class="input-group">
+<label for="customerCity">City</label>
+<input type="text" id="customerCity" placeholder="Cairo" required />
+</div>
+</div>
+<div class="input-group">
+<label for="customerAddress">Street address</label>
+<input type="text" id="customerAddress" placeholder="Building, street name, apartment" required />
+</div>
+</section>
+<section class="form-card">
+<h2>Payment method</h2>
+<div class="pay-options">
+<label class="pay-option selected" id="cashOptionBox">
+<input type="radio" name="paymentMethod" value="Cash" checked />
+<div>
+<strong>Cash on delivery</strong>
+<span>Pay in cash when your parcel arrives at your door.</span>
+</div></label>
+<label class="pay-option" id="visaOptionBox">
+<input type="radio" name="paymentMethod" value="Visa" /><div>
+<strong>Visa / Credit Card</strong>
+<span>Instant and secure card payment.</span>
+</div></label>
+</div>
+<div class="visa-fields" id="visaFields">
+<div class="input-group">
+<label for="cardName">Name on card</label>
+<input type="text" id="cardName" placeholder="Mona Ashraf" />
+</div>
+<div class="input-group">
+<label for="cardNumber">Card number</label>
+<input type="text" id="cardNumber" placeholder="4532 0151 1283 0366" maxlength="19" />
+</div>
+<div class="field-row">
+<div class="input-group">
+<label for="cardExpiry">Expiry date</label>
+<input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" /></div>
+<div class="input-group">
+<label for="cardCvv">CVV</label>
+<input type="password" id="cardCvv" placeholder="123" maxlength="4" /></div>
+</div></div></section>
+<p class="form-error" id="formError"></p>
+<button type="submit" class="place-order-btn" id="placeOrderBtn">Place order &rarr;</button>
+</form>
+<aside class="summary-card">
+<h2>Order summary</h2>
+<div class="summary-items" id="summaryItems"></div>
+<div class="summary-lines">
+<div class="line-row">
+<span>Subtotal</span>
+<span id="summarySubtotal">$0.00</span>
+</div>
+<div class="line-row">
+<span>Shipping</span>
+<span id="summaryShipping">$0.00</span>
+</div>
+<div class="line-row total-row">
+<span>Total</span>
+<strong id="summaryTotal">$0.00</strong>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<footer class="bottom-bar">
+<span>&copy; 2026 Amirati</span>
+<div class="footer-links">
+<a href="orders.html">My orders</a>
+<a href="#">Delivery &amp; returns</a>
+<a href="#">Privacy</a>
+</div>
+</footer>
+<script src="api.js"></script>
+<script src="checkout.js"></script>
+
+</body>
+</html>

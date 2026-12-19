@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "email": "mona@gmail.com",
+      "password": "$2a$10$uMBHoGsM9l1PNeW1VfvipeO1jnqBhyeTNCNsWUOn344RMUXMO7P0W",
+      "name": "Mona Ashraf",
+      "role": "user",
+      "isActive": true,
+      "id": 3
+    },
+    {
+      "email": "amira@gmail.com",
+      "password": "$2a$10$ABaFRRp3mUuXxCYknalIRe.Gw60MZjHC8ynNqfXSS8jM9Lhm16AeG",
+      "name": "Amira Al Askari",
+      "role": "admin",
+      "isActive": true,
+      "id": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "Lune Signet Ring",
+      "description": "Sculpted gold-tone signet ring for everyday wear.",
+      "category": "jewelry",
+      "sku": "AM-JW-01",
+      "image": "Home images/ring.png",
+      "sellerId": 2,
+      "price": 185,
+      "stock": 28,
+      "isApproved": true
+    },
+    {
+      "id": 2,
+      "title": "Dune Top Handle",
+      "description": "Structured leather top-handle bag with minimalist hardware.",
+      "category": "bags",
+      "sku": "AM-LG-04",
+      "image": "Home images/Leather.png",
+      "sellerId": 2,
+      "price": 480,
+      "stock": 6,
+      "isApproved": true
+    },
+    {
+      "id": 3,
+      "title": "No. 07 Ambre",
+      "description": "Warm amber fragrance with subtle woody base notes.",
+      "category": "fragrance",
+      "sku": "AM-FR-07",
+      "image": "Home images/category.png",
+      "sellerId": 1,
+      "price": 145,
+      "stock": 41,
+      "isApproved": true
+    },
+    {
+      "id": 4,
+      "title": "Ciel Chain",
+      "description": "Fine link chain necklace designed for layering.",
+      "category": "jewelry",
+      "sku": "AM-JW-06",
+      "image": "Home images/Jewelry.png",
+      "sellerId": 1,
+      "price": 235,
+      "stock": 18,
+      "isApproved": true
+    },
+    {
+      "id": 6,
+      "title": "Velvet Neroli",
+      "description": "Soft citrus-floral eau de parfum with clean musk.",
+      "category": "fragrance",
+      "sku": "AM-FR-11",
+      "image": "Home images/perfume.png",
+      "sellerId": 1,
+      "price": 160,
+      "stock": 13,
+      "isApproved": true
+    }
+  ],
+  "orders": [
+    {
+      "productId": "6",
+      "userId": 3,
+      "quantity": 1,
+      "totalAmount": 160,
+      "id": 1
+    },
+    {
+      "productId": "4",
+      "userId": 3,
+      "quantity": 1,
+      "totalAmount": 235,
+      "id": 2
+    }
+  ]
+}

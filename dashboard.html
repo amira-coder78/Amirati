@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AMIRATI - Dashboard</title>
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+<div class="dash-layout">
+<aside class="sidebar">
+<div class="side-brand">
+<img src="Home images/tag.svg" alt="Amirati" class="icon-img" />
+<span>AMIRATI</span></div>
+<nav class="side-nav">
+<a href="#overview" class="side-link active" data-dash-tab="overview">
+<img src="dash images/view.svg" alt="Overview" class="icon-img" />
+<span>Overview</span>
+</a>
+<a href="orders.html" class="side-link">
+<img src="Home images/bag.svg" alt="Orders" class="icon-img" />
+<span>Orders</span>
+</a>
+<a href="#products-section" class="side-link" data-dash-tab="products">
+<img src="dash images/prod.svg" alt="Products" class="icon-img" />
+<span>Products</span></a>
+<a href="#users-section" class="side-link" data-dash-tab="customers">
+<img src="dash images/users.svg" alt="Customers" class="icon-img" />
+<span>Customers</span></a>
+<a href="#settings-section" class="side-link" data-dash-tab="settings">
+<img src="dash images/sett.svg" alt="Settings" class="icon-img" />
+<span>Settings</span></a><a href="home.html" class="side-link">
+<img src="dash images/view.svg" alt="View boutique" class="icon-img" />
+<span>View boutique</span></a></nav>
+</aside>
+<div class="main-area">
+<header class="dash-header">
+<span class="header-title">Amirati administration</span>
+
+<div class="header-right">
+<button type="button" class="theme-btn" id="themeToggle" title="Switch theme">
+<img src="Home images/sun.svg" alt="sun" class="icon-img icon-sun" />
+<img src="Home images/moon.svg" alt="moon" class="icon-img icon-moon" />
+</button>
+<div class="admin-pill">
+<img src="Home images/person.svg" alt="Admin" class="icon-img" />
+<span id="adminNameLabel">Admin</span>
+<span class="caret">&#8964;</span>
+</div>
+</div>
+</header>
+<main class="dash-content">
+<div class="title-row"><div>
+<h1>Dashboard</h1>
+<p class="sub-text">Sales, stock and customer activity at a glance.</p></div>
+<button type="button" class="date-btn" id="dateRangeBtn">
+<img src="dash images/calender.svg" alt="Calendar" class="icon-img" />
+<span id="dateRangeText">Dec 18, 2026</span>
+<span class="caret">&#8964;</span>
+</button>
+</div>
+<section class="kpi-grid" id="overview-section">
+<div class="kpi-card">
+<img src="dash images/cart.svg" alt="Total Sales" class="kpi-icon" />
+<div>
+<p class="kpi-label">Total Sales</p>
+<p class="kpi-value">$24,860</p>
+</div>
+</div>
+<div class="kpi-card">
+<img src="dash images/prod.svg" alt="Total Orders" class="kpi-icon" /><div>
+<p class="kpi-label">Total Orders</p>
+<p class="kpi-value">186</p>
+</div>
+</div>
+<div class="kpi-card">
+<img src="dash images/users.svg" alt="Customers" class="kpi-icon" />
+<div>
+<p class="kpi-label">Customers</p>
+<p class="kpi-value">1,248</p>
+</div></div>
+<div class="kpi-card">
+<img src="dash images/star.svg" alt="Active Products" class="kpi-icon" />
+<div>
+<p class="kpi-label">Active Products</p>
+<p class="kpi-value">42</p>
+</div>
+</div>
+</section>
+<section class="panels-grid">
+<div class="panel-card" id="users-section">
+<div class="panel-head">
+<div class="panel-title">
+<img src="dash images/users.svg" alt="Users" class="icon-img gold-icon" />
+<h2>Users</h2>
+</div><a href="#users-section" class="view-all" data-dash-tab="customers">View all &rarr;</a>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Customer</th>
+<th>Email</th>
+<th>Orders</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Haneen Alaa</td>
+<td class="muted-col">haneen@example.com</td>
+<td>6</td>
+<td><span class="active-badge">Active</span></td>
+</tr>
+<tr>
+<td>Sama Sameh</td>
+<td class="muted-col">sama@example.com</td>
+<td>3</td>
+<td><span class="active-badge">Active</span></td>
+</tr>
+<tr>
+<td>Roqia Mohamed</td>
+<td class="muted-col">roqia@example.com</td>
+<td>2</td>
+<td><span class="active-badge">Active</span></td>
+</tr>
+<tr>
+<td>Nora Ali</td>
+<td class="muted-col">nora@example.com</td>
+<td>1</td>
+<td><span class="active-badge">Active</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="panel-card" id="products-section">
+<div class="panel-head">
+<div class="panel-title">
+<img src="dash images/prod.svg" alt="Products" class="icon-img gold-icon" />
+<h2>Products</h2>
+</div>
+<a href="#products-section" class="view-all" data-dash-tab="products">View all &rarr;</a>
+</div>
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Product</th>
+<th>SKU</th>
+<th>Price</th>
+<th>Stock</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="prod-cell">
+<img src="Home images/ring.png" alt="Lune Signet Ring" class="prod-thumb" />
+<span>Lune Signet Ring</span>
+</div>
+</td>
+<td class="muted-col">AM-JW-01</td>
+<td>$185</td>
+<td>28</td>
+</tr>
+<tr>
+<td>
+<div class="prod-cell">
+<img src="Home images/handbag.png" alt="Dune Top Handle" class="prod-thumb" />
+<span>Dune Top Handle</span>
+</div>
+</td>
+<td class="muted-col">AM-LG-04</td>
+<td>$480</td>
+<td>6</td>
+</tr>
+<tr>
+<td>
+<div class="prod-cell">
+<img src="Home images/Jewelry.png" alt="No. 07 Ambre" class="prod-thumb" />
+<span>No. 07 Ambre</span>
+</div>
+</td>
+<td class="muted-col">AM-FR-07</td>
+<td>$145</td>
+<td>41</td>
+</tr>
+<tr>
+<td>
+<div class="prod-cell">
+<img src="Home images/Leather.png" alt="Ciel Chain" class="prod-thumb" />
+<span>Ciel Chain</span>
+</div>
+</td>
+<td class="muted-col">AM-JW-06</td>
+<td>$235</td>
+<td>19</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="panel-card settings-panel" id="settings-section" hidden>
+<div class="panel-head">
+<div class="panel-title">
+<img src="dash images/sett.svg" alt="Settings" class="icon-img gold-icon" />
+<h2>Settings</h2>
+</div>
+</div>
+<div class="settings-body">
+<p class="sub-text">API Endpoint: <strong>http://localhost:3000</strong></p>
+<p class="sub-text">Signed-in role: <strong id="adminRoleLabel">admin</strong></p>
+<button type="button" class="dash-logout-btn" id="dashLogoutBtn">Logout</button>
+</div>
+</section>
+</main>
+</div>
+</div>
+<script src="api.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

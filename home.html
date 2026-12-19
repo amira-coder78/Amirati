@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AMIRATI - Boutique</title>
+<link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+<div class="top-notice">
+COMPLIMENTARY SHIPPING ON ORDERS OVER $250
+</div>
+<header class="navbar">
+<a href="home.html" class="brand">
+<img src="Home images/tag.svg" alt="Amirati" class="icon-img" />
+<span>AMIRATI</span>
+</a>
+<nav class="nav-menu">
+<a href="home.html" class="active">Home</a>
+<a href="#categories">Collections</a>
+<a href="#selected-pieces">New arrivals</a>
+<a href="orders.html">My orders</a>
+<a href="sell.html" data-sell-link>Sell piece</a>
+</nav>
+<div class="nav-right">
+<button type="button" class="theme-btn" id="themeToggle" title="Switch theme">
+<img src="Home images/sun.svg" alt="sun" class="icon-img icon-sun" />
+<img src="Home images/moon.svg" alt="moon" class="icon-img icon-moon" />
+</button>
+<button type="button" class="nav-icon-btn" id="searchBtn" title="Search" aria-label="Search">
+<img src="Home images/search.svg" alt="Search" class="icon-img" />
+</button>
+<a href="login.html" class="nav-icon-btn" title="Account" aria-label="Account">
+<img src="Home images/person.svg" alt="Account" class="icon-img" />
+</a>
+<button type="button" class="nav-icon-btn bag-link" id="openBagBtn" title="Shopping bag" aria-label="Shopping bag">
+<img src="Home images/bag.svg" alt="Bag" class="icon-img" />
+<span id="bagCount"></span>
+</button>
+</div>
+</header>
+<section class="search-bar-wrap" id="searchBox">
+<div class="search-bar-inner">
+<input type="text" id="searchInput" placeholder="Search jewelry, bags, fragrance..." />
+<select id="productSelect" aria-label="Choose product">
+<option value="all">All products</option>
+<option value="Dune Top Handle">Dune Top Handle</option>
+<option value="Lune Signet Ring">Lune Signet Ring</option>
+<option value="No. 07 Ambre">No. 07 Ambre</option>
+<option value="Ciel Chain">Ciel Chain</option>
+</select>
+</div>
+</section>
+<section class="hero">
+<img src="Home images/Hero.png" alt="Amirati collection" class="hero-img" />
+<div class="hero-overlay">
+<p class="eyebrow">THE AMIRATI WORLD / NO. 01</p>
+<h1>Objects to treasure.</h1>
+<p class="hero-sub">Fine objects, chosen with intention.</p>
+<a href="#selected-pieces" class="hero-btn">Explore pieces &rarr;</a>
+</div>
+</section>
+<section class="section" id="categories">
+<div class="section-head">
+<p class="eyebrow">CATEGORIES</p>
+<h2>Curated departments</h2>
+</div>
+
+<div class="cat-grid">
+<a href="#selected-pieces" class="cat-card">
+<img src="Home images/Jewelry.png" alt="Jewelry" />
+<span>Jewelry</span>
+</a>
+<a href="#selected-pieces" class="cat-card">
+<img src="Home images/Leather.png" alt="Leather Goods" />
+<span>Leather Goods</span>
+</a>
+<a href="#selected-pieces" class="cat-card">
+<img src="Home images/category.png" alt="Fragrance" />
+<span>Fragrance</span>
+</a></div></section>
+<section class="section" id="selected-pieces">
+<div class="section-head">
+<p class="eyebrow">SELECTED PIECES</p>
+<h2>New arrivals</h2>
+</div>
+<div class="products-grid">
+<article class="product-card" data-product-name="Dune Top Handle">
+<img src="Home images/handbag.png" alt="Dune Top Handle" />
+<div class="product-body">
+<h3>Dune Top Handle</h3>
+<p class="product-price">$480.00</p>
+<button type="button"class="add-btn"data-add-to-bag="dune-bag"data-id="dune-bag"data-name="Dune Top Handle"data-price="480">
+Add to bag</button>
+</div>
+</article>
+<article class="product-card" data-product-name="Lune Signet Ring">
+<img src="Home images/ring.png" alt="Lune Signet Ring" />
+<div class="product-body">
+<h3>Lune Signet Ring</h3>
+<p class="product-price">$185.00</p>
+<button  type="button" class="add-btn"data-add-to-bag="lune-ring"data-id="lune-ring"data-name="Lune Signet Ring"data-price="185">
+Add to bag</button>
+</div>
+</article>
+<article class="product-card" data-product-name="No. 07 Ambre">
+<img src="Home images/perfume.png" alt="No. 07 Ambre" />
+<div class="product-body">
+<h3>No. 07 Ambre</h3>
+<p class="product-price">$145.00</p>
+<button type="button"class="add-btn"data-add-to-bag="no-07-ambre"data-id="no-07-ambre"data-name="No. 07 Ambre"data-price="145">
+Add to bag</button>
+</div>
+</article>
+<article class="product-card" data-product-name="Ciel Chain">
+<img src="Home images/Jewelry.png" alt="Ciel Chain" />
+<div class="product-body">
+<h3>Ciel Chain</h3>
+<p class="product-price">$235.00</p>
+<button type="button"class="add-btn"data-add-to-bag="ciel-chain"data-id="ciel-chain"data-name="Ciel Chain"data-price="235">
+Add to bag
+</button>
+</div>
+</article>
+</div></section>
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-top">
+<div class="footer-brand">
+<div class="brand">
+<img src="Home images/tag.svg" alt="Amirati" class="icon-img" />
+<span>AMIRATI</span>
+</div>
+<p>Jewelry, leather and fragrance.</p>
+</div>
+<div>
+<h4>EXPLORE</h4>
+<ul>
+<li><a href="#categories">Collections</a></li>
+<li><a href="#selected-pieces">New arrivals</a></li>
+<li><a href="orders.html">My orders</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+</ul>
+</div>
+<div>
+<h4>CLIENT CARE</h4>
+<ul>
+<li><a href="#">Contact us</a></li>
+<li><a href="#">Delivery &amp; returns</a></li>
+<li><a href="#">Care guide</a></li>
+</ul>
+</div>
+<div>
+<h4>FOLLOW AMIRATI</h4>
+<ul>
+<li><a href="#">Instagram</a></li>
+<li><a href="#">Pinterest</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-end">
+<span>&copy; 2026 Amirati &middot; All rights reserved</span>
+<div class="footer-links">
+<a href="#">Privacy</a>
+<a href="#">Terms</a>
+<span>USD $</span>
+</div>
+</div>
+</div>
+</footer>
+<div class="bag-overlay" id="bagOverlay"></div>
+<aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag">
+<div>
+<div class="bag-header">
+<h3>Shopping bag</h3>
+<button type="button" class="close-bag-btn" id="closeBagBtn" aria-label="Close bag">&times;</button>
+</div>
+<div class="bag-items" id="bagItems"></div>
+</div>
+<div class="bag-footer">
+<div class="bag-subtotal-row">
+<span>Subtotal</span>
+<strong id="bagSubtotal">$0.00</strong>
+</div>
+<button type="button" class="checkout-btn" id="checkoutBtn">Continue to checkout</button>
+<p class="checkout-msg" id="checkoutMessage"></p>
+</div>
+</aside>
+<script src="api.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
